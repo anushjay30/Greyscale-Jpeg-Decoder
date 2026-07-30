@@ -1,0 +1,18 @@
+# Simulation build artifacts
+build/
+*.out
+*.vcd
+
+# Python verification-tool artifacts (tools/compare_pgm.py is source; its
+# bytecode cache is not)
+__pycache__/
+*.pyc
+
+# Generated PGM visualizations (regenerate with `make visualize`).
+# The trusted reference fixture is committed and must not be ignored.
+output/*.pgm
+!output/reference_detailed.pgm
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
